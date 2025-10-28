@@ -64,17 +64,3 @@ I included a minimal `requirements.txt` with the common packages used in these e
 - Scripts were written as learning notes: readability and clarity were prioritized over production concerns (no packaging, limited error handling).
 - Filenames and folder names are preserved as they are in the workspace (for example, the folder `Nave Bayes` — which contains Naive Bayes variants — is left as-is).
 
-## Next steps (ideas)
-
-- Add a `README` for each folder explaining input datasets and expected outputs.
-- Add a small `datasets/` folder with tiny example CSV files so scripts run out-of-the-box.
-- Add tests or a simple runner script that executes each example and reports basic metrics.
-
----
-
-If you want, I can also:
-- create a small `datasets/` folder with tiny sample CSVs for the examples,
-- generate per-folder READMEs with explicit input/output notes, or
-- create a single runner script that executes all examples and collects metrics.
-
-Tell me which next step you'd like and I'll implement it.
